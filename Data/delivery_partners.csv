@@ -1,0 +1,801 @@
+partner_id,home_station_id,partner_type,vehicle_type,partner_experience_months
+DP00001,ST043,Full Time,Two Wheeler,39
+DP00002,ST017,Contract,Three Wheeler,51
+DP00003,ST060,Contract,Three Wheeler,65
+DP00004,ST037,Contract,Van,28
+DP00005,ST047,Full Time,Van,42
+DP00006,ST021,Full Time,Two Wheeler,45
+DP00007,ST040,Contract,Two Wheeler,64
+DP00008,ST040,Contract,Two Wheeler,14
+DP00009,ST036,Full Time,Two Wheeler,38
+DP00010,ST036,Full Time,Two Wheeler,61
+DP00011,ST043,Fleet Partner,Two Wheeler,21
+DP00012,ST060,Contract,Van,27
+DP00013,ST053,Full Time,Two Wheeler,33
+DP00014,ST019,Contract,Van,51
+DP00015,ST054,Contract,Van,49
+DP00016,ST021,Contract,Two Wheeler,10
+DP00017,ST015,Fleet Partner,Two Wheeler,15
+DP00018,ST012,Full Time,Two Wheeler,59
+DP00019,ST043,Fleet Partner,Two Wheeler,49
+DP00020,ST028,Full Time,Three Wheeler,38
+DP00021,ST050,Full Time,Van,31
+DP00022,ST051,Contract,Two Wheeler,70
+DP00023,ST033,Contract,Two Wheeler,64
+DP00024,ST013,Full Time,Three Wheeler,30
+DP00025,ST007,Full Time,Two Wheeler,26
+DP00026,ST058,Full Time,Three Wheeler,63
+DP00027,ST019,Full Time,Two Wheeler,25
+DP00028,ST001,Full Time,Two Wheeler,30
+DP00029,ST024,Full Time,Two Wheeler,67
+DP00030,ST049,Fleet Partner,Two Wheeler,8
+DP00031,ST006,Contract,Two Wheeler,51
+DP00032,ST042,Fleet Partner,Two Wheeler,50
+DP00033,ST025,Full Time,Two Wheeler,28
+DP00034,ST055,Full Time,Three Wheeler,14
+DP00035,ST027,Contract,Two Wheeler,62
+DP00036,ST032,Contract,Three Wheeler,58
+DP00037,ST028,Contract,Two Wheeler,62
+DP00038,ST041,Full Time,Two Wheeler,25
+DP00039,ST005,Contract,Two Wheeler,70
+DP00040,ST003,Contract,Three Wheeler,55
+DP00041,ST035,Contract,Two Wheeler,18
+DP00042,ST024,Contract,Two Wheeler,35
+DP00043,ST011,Full Time,Van,23
+DP00044,ST047,Full Time,Two Wheeler,39
+DP00045,ST045,Fleet Partner,Three Wheeler,14
+DP00046,ST007,Contract,Three Wheeler,53
+DP00047,ST012,Full Time,Two Wheeler,34
+DP00048,ST047,Full Time,Two Wheeler,48
+DP00049,ST029,Full Time,Three Wheeler,47
+DP00050,ST019,Fleet Partner,Van,48
+DP00051,ST032,Contract,Two Wheeler,55
+DP00052,ST022,Contract,Three Wheeler,48
+DP00053,ST006,Fleet Partner,Three Wheeler,38
+DP00054,ST039,Contract,Two Wheeler,43
+DP00055,ST042,Fleet Partner,Three Wheeler,46
+DP00056,ST005,Contract,Two Wheeler,59
+DP00057,ST015,Contract,Two Wheeler,35
+DP00058,ST038,Fleet Partner,Van,22
+DP00059,ST046,Contract,Three Wheeler,19
+DP00060,ST055,Full Time,Two Wheeler,14
+DP00061,ST037,Full Time,Two Wheeler,44
+DP00062,ST006,Full Time,Two Wheeler,53
+DP00063,ST022,Full Time,Two Wheeler,23
+DP00064,ST016,Contract,Two Wheeler,39
+DP00065,ST060,Contract,Two Wheeler,27
+DP00066,ST001,Full Time,Two Wheeler,65
+DP00067,ST023,Fleet Partner,Two Wheeler,66
+DP00068,ST032,Full Time,Three Wheeler,70
+DP00069,ST018,Full Time,Three Wheeler,62
+DP00070,ST044,Full Time,Two Wheeler,63
+DP00071,ST008,Fleet Partner,Two Wheeler,41
+DP00072,ST056,Contract,Van,40
+DP00073,ST025,Full Time,Two Wheeler,22
+DP00074,ST023,Full Time,Two Wheeler,55
+DP00075,ST056,Contract,Two Wheeler,24
+DP00076,ST009,Fleet Partner,Van,25
+DP00077,ST029,Contract,Two Wheeler,69
+DP00078,ST002,Contract,Van,2
+DP00079,ST031,Contract,Van,9
+DP00080,ST020,Full Time,Van,57
+DP00081,ST045,Contract,Three Wheeler,50
+DP00082,ST031,Contract,Three Wheeler,57
+DP00083,ST038,Contract,Van,34
+DP00084,ST055,Full Time,Two Wheeler,1
+DP00085,ST058,Full Time,Three Wheeler,22
+DP00086,ST013,Contract,Two Wheeler,63
+DP00087,ST031,Contract,Two Wheeler,48
+DP00088,ST047,Contract,Two Wheeler,64
+DP00089,ST008,Contract,Van,1
+DP00090,ST029,Contract,Two Wheeler,24
+DP00091,ST034,Fleet Partner,Two Wheeler,50
+DP00092,ST053,Contract,Two Wheeler,2
+DP00093,ST006,Fleet Partner,Two Wheeler,33
+DP00094,ST052,Contract,Two Wheeler,64
+DP00095,ST015,Contract,Two Wheeler,12
+DP00096,ST052,Contract,Two Wheeler,6
+DP00097,ST040,Full Time,Van,46
+DP00098,ST025,Contract,Van,17
+DP00099,ST009,Contract,Two Wheeler,14
+DP00100,ST021,Fleet Partner,Two Wheeler,40
+DP00101,ST045,Contract,Two Wheeler,44
+DP00102,ST013,Fleet Partner,Two Wheeler,59
+DP00103,ST041,Full Time,Three Wheeler,8
+DP00104,ST014,Fleet Partner,Three Wheeler,57
+DP00105,ST005,Contract,Two Wheeler,49
+DP00106,ST037,Contract,Three Wheeler,50
+DP00107,ST049,Contract,Two Wheeler,18
+DP00108,ST058,Fleet Partner,Van,60
+DP00109,ST031,Full Time,Two Wheeler,9
+DP00110,ST037,Contract,Three Wheeler,50
+DP00111,ST041,Fleet Partner,Two Wheeler,10
+DP00112,ST025,Full Time,Two Wheeler,46
+DP00113,ST003,Contract,Two Wheeler,33
+DP00114,ST015,Contract,Three Wheeler,13
+DP00115,ST023,Contract,Van,14
+DP00116,ST040,Fleet Partner,Three Wheeler,32
+DP00117,ST019,Full Time,Two Wheeler,27
+DP00118,ST013,Contract,Two Wheeler,33
+DP00119,ST055,Contract,Van,32
+DP00120,ST006,Contract,Two Wheeler,2
+DP00121,ST048,Full Time,Two Wheeler,31
+DP00122,ST006,Full Time,Two Wheeler,30
+DP00123,ST020,Contract,Three Wheeler,29
+DP00124,ST052,Full Time,Two Wheeler,17
+DP00125,ST051,Contract,Two Wheeler,14
+DP00126,ST023,Full Time,Two Wheeler,7
+DP00127,ST002,Fleet Partner,Two Wheeler,45
+DP00128,ST057,Fleet Partner,Two Wheeler,40
+DP00129,ST054,Contract,Van,59
+DP00130,ST030,Fleet Partner,Three Wheeler,18
+DP00131,ST002,Fleet Partner,Van,30
+DP00132,ST042,Contract,Two Wheeler,14
+DP00133,ST047,Contract,Two Wheeler,68
+DP00134,ST050,Contract,Two Wheeler,57
+DP00135,ST044,Contract,Van,11
+DP00136,ST053,Contract,Two Wheeler,59
+DP00137,ST031,Contract,Two Wheeler,67
+DP00138,ST010,Contract,Two Wheeler,48
+DP00139,ST042,Full Time,Two Wheeler,72
+DP00140,ST014,Contract,Three Wheeler,14
+DP00141,ST038,Fleet Partner,Two Wheeler,21
+DP00142,ST010,Full Time,Two Wheeler,46
+DP00143,ST003,Full Time,Two Wheeler,39
+DP00144,ST027,Fleet Partner,Two Wheeler,52
+DP00145,ST036,Full Time,Van,70
+DP00146,ST010,Contract,Three Wheeler,17
+DP00147,ST048,Contract,Van,63
+DP00148,ST040,Contract,Two Wheeler,10
+DP00149,ST049,Full Time,Three Wheeler,34
+DP00150,ST022,Full Time,Two Wheeler,32
+DP00151,ST040,Contract,Two Wheeler,59
+DP00152,ST058,Contract,Two Wheeler,31
+DP00153,ST011,Contract,Two Wheeler,60
+DP00154,ST049,Fleet Partner,Two Wheeler,12
+DP00155,ST038,Contract,Three Wheeler,72
+DP00156,ST044,Contract,Three Wheeler,14
+DP00157,ST038,Contract,Two Wheeler,43
+DP00158,ST042,Full Time,Two Wheeler,36
+DP00159,ST047,Contract,Three Wheeler,7
+DP00160,ST003,Contract,Two Wheeler,38
+DP00161,ST002,Fleet Partner,Three Wheeler,63
+DP00162,ST006,Contract,Two Wheeler,39
+DP00163,ST056,Full Time,Three Wheeler,51
+DP00164,ST026,Contract,Two Wheeler,71
+DP00165,ST060,Contract,Two Wheeler,22
+DP00166,ST055,Fleet Partner,Two Wheeler,3
+DP00167,ST021,Contract,Two Wheeler,50
+DP00168,ST006,Contract,Two Wheeler,57
+DP00169,ST051,Full Time,Two Wheeler,11
+DP00170,ST026,Fleet Partner,Two Wheeler,26
+DP00171,ST018,Contract,Van,26
+DP00172,ST048,Contract,Two Wheeler,55
+DP00173,ST029,Contract,Two Wheeler,64
+DP00174,ST020,Fleet Partner,Two Wheeler,53
+DP00175,ST024,Contract,Three Wheeler,22
+DP00176,ST056,Full Time,Two Wheeler,45
+DP00177,ST019,Contract,Two Wheeler,20
+DP00178,ST057,Full Time,Van,46
+DP00179,ST036,Contract,Two Wheeler,70
+DP00180,ST004,Contract,Two Wheeler,48
+DP00181,ST007,Contract,Two Wheeler,57
+DP00182,ST037,Full Time,Van,54
+DP00183,ST009,Fleet Partner,Two Wheeler,35
+DP00184,ST009,Fleet Partner,Two Wheeler,10
+DP00185,ST028,Contract,Van,71
+DP00186,ST027,Contract,Three Wheeler,26
+DP00187,ST057,Full Time,Two Wheeler,64
+DP00188,ST054,Full Time,Two Wheeler,61
+DP00189,ST056,Fleet Partner,Two Wheeler,50
+DP00190,ST005,Contract,Three Wheeler,40
+DP00191,ST049,Full Time,Two Wheeler,20
+DP00192,ST057,Contract,Two Wheeler,10
+DP00193,ST037,Contract,Van,63
+DP00194,ST060,Full Time,Three Wheeler,70
+DP00195,ST049,Fleet Partner,Two Wheeler,49
+DP00196,ST041,Full Time,Van,72
+DP00197,ST025,Full Time,Two Wheeler,16
+DP00198,ST022,Contract,Van,37
+DP00199,ST024,Full Time,Two Wheeler,13
+DP00200,ST016,Contract,Two Wheeler,39
+DP00201,ST035,Contract,Two Wheeler,65
+DP00202,ST026,Full Time,Two Wheeler,22
+DP00203,ST018,Contract,Two Wheeler,31
+DP00204,ST011,Contract,Two Wheeler,38
+DP00205,ST031,Fleet Partner,Two Wheeler,34
+DP00206,ST002,Fleet Partner,Two Wheeler,70
+DP00207,ST023,Full Time,Two Wheeler,31
+DP00208,ST004,Contract,Two Wheeler,19
+DP00209,ST021,Contract,Two Wheeler,24
+DP00210,ST040,Full Time,Two Wheeler,22
+DP00211,ST039,Full Time,Two Wheeler,23
+DP00212,ST002,Contract,Two Wheeler,65
+DP00213,ST043,Contract,Three Wheeler,37
+DP00214,ST019,Fleet Partner,Three Wheeler,28
+DP00215,ST029,Full Time,Two Wheeler,11
+DP00216,ST041,Full Time,Two Wheeler,71
+DP00217,ST003,Fleet Partner,Two Wheeler,12
+DP00218,ST011,Fleet Partner,Two Wheeler,26
+DP00219,ST010,Contract,Two Wheeler,51
+DP00220,ST020,Contract,Two Wheeler,1
+DP00221,ST001,Contract,Two Wheeler,23
+DP00222,ST002,Full Time,Two Wheeler,69
+DP00223,ST031,Contract,Van,2
+DP00224,ST007,Contract,Two Wheeler,18
+DP00225,ST027,Contract,Three Wheeler,7
+DP00226,ST014,Fleet Partner,Two Wheeler,50
+DP00227,ST060,Fleet Partner,Three Wheeler,1
+DP00228,ST008,Contract,Two Wheeler,4
+DP00229,ST029,Full Time,Two Wheeler,35
+DP00230,ST029,Fleet Partner,Two Wheeler,54
+DP00231,ST045,Contract,Two Wheeler,66
+DP00232,ST008,Full Time,Two Wheeler,16
+DP00233,ST058,Contract,Two Wheeler,42
+DP00234,ST019,Contract,Two Wheeler,58
+DP00235,ST003,Full Time,Two Wheeler,53
+DP00236,ST044,Full Time,Van,70
+DP00237,ST033,Fleet Partner,Two Wheeler,6
+DP00238,ST040,Fleet Partner,Two Wheeler,4
+DP00239,ST055,Contract,Two Wheeler,50
+DP00240,ST023,Full Time,Van,27
+DP00241,ST055,Contract,Van,54
+DP00242,ST056,Contract,Two Wheeler,52
+DP00243,ST033,Full Time,Two Wheeler,32
+DP00244,ST048,Contract,Two Wheeler,72
+DP00245,ST003,Full Time,Two Wheeler,64
+DP00246,ST037,Contract,Two Wheeler,27
+DP00247,ST005,Contract,Two Wheeler,1
+DP00248,ST027,Contract,Two Wheeler,72
+DP00249,ST045,Full Time,Two Wheeler,70
+DP00250,ST004,Contract,Two Wheeler,65
+DP00251,ST025,Contract,Two Wheeler,5
+DP00252,ST025,Contract,Two Wheeler,52
+DP00253,ST015,Contract,Two Wheeler,70
+DP00254,ST033,Contract,Van,28
+DP00255,ST049,Contract,Two Wheeler,55
+DP00256,ST060,Full Time,Two Wheeler,39
+DP00257,ST055,Contract,Two Wheeler,34
+DP00258,ST058,Full Time,Three Wheeler,52
+DP00259,ST013,Contract,Two Wheeler,42
+DP00260,ST007,Contract,Two Wheeler,50
+DP00261,ST011,Contract,Two Wheeler,17
+DP00262,ST059,Fleet Partner,Two Wheeler,21
+DP00263,ST014,Full Time,Three Wheeler,47
+DP00264,ST046,Fleet Partner,Two Wheeler,41
+DP00265,ST025,Contract,Two Wheeler,28
+DP00266,ST041,Contract,Two Wheeler,61
+DP00267,ST046,Contract,Two Wheeler,25
+DP00268,ST055,Full Time,Two Wheeler,35
+DP00269,ST006,Full Time,Two Wheeler,23
+DP00270,ST020,Full Time,Two Wheeler,41
+DP00271,ST008,Contract,Three Wheeler,41
+DP00272,ST024,Full Time,Van,24
+DP00273,ST022,Contract,Two Wheeler,56
+DP00274,ST053,Fleet Partner,Two Wheeler,12
+DP00275,ST043,Contract,Three Wheeler,56
+DP00276,ST007,Full Time,Three Wheeler,5
+DP00277,ST027,Contract,Two Wheeler,19
+DP00278,ST043,Full Time,Two Wheeler,30
+DP00279,ST045,Contract,Two Wheeler,31
+DP00280,ST049,Full Time,Two Wheeler,46
+DP00281,ST014,Full Time,Two Wheeler,68
+DP00282,ST054,Fleet Partner,Two Wheeler,55
+DP00283,ST055,Full Time,Two Wheeler,40
+DP00284,ST014,Full Time,Van,7
+DP00285,ST040,Full Time,Two Wheeler,72
+DP00286,ST041,Contract,Two Wheeler,23
+DP00287,ST053,Contract,Van,45
+DP00288,ST006,Full Time,Van,59
+DP00289,ST014,Full Time,Two Wheeler,51
+DP00290,ST052,Fleet Partner,Two Wheeler,9
+DP00291,ST003,Full Time,Two Wheeler,19
+DP00292,ST029,Full Time,Two Wheeler,72
+DP00293,ST018,Full Time,Two Wheeler,56
+DP00294,ST038,Fleet Partner,Two Wheeler,46
+DP00295,ST029,Contract,Three Wheeler,33
+DP00296,ST052,Contract,Two Wheeler,68
+DP00297,ST005,Contract,Three Wheeler,53
+DP00298,ST031,Contract,Three Wheeler,53
+DP00299,ST032,Contract,Two Wheeler,66
+DP00300,ST031,Fleet Partner,Two Wheeler,70
+DP00301,ST005,Contract,Three Wheeler,62
+DP00302,ST028,Contract,Two Wheeler,48
+DP00303,ST053,Full Time,Two Wheeler,17
+DP00304,ST037,Contract,Two Wheeler,20
+DP00305,ST007,Contract,Two Wheeler,12
+DP00306,ST044,Full Time,Two Wheeler,58
+DP00307,ST056,Full Time,Three Wheeler,25
+DP00308,ST049,Full Time,Two Wheeler,17
+DP00309,ST006,Full Time,Two Wheeler,53
+DP00310,ST002,Contract,Two Wheeler,41
+DP00311,ST011,Full Time,Two Wheeler,18
+DP00312,ST021,Contract,Three Wheeler,27
+DP00313,ST056,Full Time,Two Wheeler,35
+DP00314,ST026,Contract,Two Wheeler,58
+DP00315,ST059,Full Time,Two Wheeler,1
+DP00316,ST006,Full Time,Two Wheeler,55
+DP00317,ST046,Contract,Two Wheeler,6
+DP00318,ST046,Full Time,Two Wheeler,63
+DP00319,ST058,Contract,Two Wheeler,9
+DP00320,ST032,Contract,Two Wheeler,18
+DP00321,ST037,Fleet Partner,Three Wheeler,27
+DP00322,ST001,Contract,Two Wheeler,72
+DP00323,ST053,Contract,Three Wheeler,29
+DP00324,ST038,Contract,Van,58
+DP00325,ST043,Contract,Two Wheeler,19
+DP00326,ST021,Contract,Three Wheeler,28
+DP00327,ST005,Contract,Two Wheeler,38
+DP00328,ST044,Contract,Two Wheeler,10
+DP00329,ST044,Contract,Van,3
+DP00330,ST011,Contract,Van,26
+DP00331,ST050,Full Time,Two Wheeler,57
+DP00332,ST001,Contract,Two Wheeler,8
+DP00333,ST040,Contract,Two Wheeler,59
+DP00334,ST006,Contract,Two Wheeler,45
+DP00335,ST046,Full Time,Van,20
+DP00336,ST027,Contract,Two Wheeler,9
+DP00337,ST020,Fleet Partner,Two Wheeler,40
+DP00338,ST045,Full Time,Three Wheeler,31
+DP00339,ST049,Contract,Two Wheeler,8
+DP00340,ST037,Full Time,Two Wheeler,49
+DP00341,ST045,Contract,Two Wheeler,61
+DP00342,ST001,Full Time,Two Wheeler,33
+DP00343,ST050,Contract,Two Wheeler,33
+DP00344,ST036,Full Time,Two Wheeler,64
+DP00345,ST010,Full Time,Two Wheeler,28
+DP00346,ST029,Full Time,Two Wheeler,18
+DP00347,ST038,Full Time,Three Wheeler,61
+DP00348,ST048,Contract,Two Wheeler,38
+DP00349,ST032,Full Time,Van,68
+DP00350,ST016,Full Time,Three Wheeler,66
+DP00351,ST016,Fleet Partner,Three Wheeler,59
+DP00352,ST044,Contract,Two Wheeler,26
+DP00353,ST052,Contract,Two Wheeler,52
+DP00354,ST038,Full Time,Three Wheeler,35
+DP00355,ST048,Fleet Partner,Three Wheeler,56
+DP00356,ST038,Contract,Two Wheeler,68
+DP00357,ST030,Full Time,Two Wheeler,53
+DP00358,ST025,Contract,Two Wheeler,36
+DP00359,ST030,Contract,Two Wheeler,72
+DP00360,ST001,Contract,Two Wheeler,63
+DP00361,ST035,Contract,Three Wheeler,18
+DP00362,ST012,Contract,Two Wheeler,68
+DP00363,ST055,Contract,Two Wheeler,35
+DP00364,ST051,Full Time,Two Wheeler,19
+DP00365,ST030,Contract,Three Wheeler,22
+DP00366,ST038,Full Time,Two Wheeler,57
+DP00367,ST003,Contract,Two Wheeler,28
+DP00368,ST035,Full Time,Three Wheeler,48
+DP00369,ST052,Contract,Two Wheeler,33
+DP00370,ST032,Contract,Two Wheeler,72
+DP00371,ST052,Contract,Two Wheeler,10
+DP00372,ST005,Contract,Two Wheeler,43
+DP00373,ST059,Contract,Two Wheeler,26
+DP00374,ST021,Fleet Partner,Two Wheeler,58
+DP00375,ST002,Fleet Partner,Two Wheeler,68
+DP00376,ST038,Fleet Partner,Two Wheeler,25
+DP00377,ST037,Full Time,Two Wheeler,66
+DP00378,ST008,Full Time,Three Wheeler,44
+DP00379,ST021,Contract,Three Wheeler,4
+DP00380,ST056,Full Time,Two Wheeler,57
+DP00381,ST012,Contract,Two Wheeler,40
+DP00382,ST005,Full Time,Two Wheeler,70
+DP00383,ST050,Contract,Two Wheeler,34
+DP00384,ST041,Full Time,Two Wheeler,19
+DP00385,ST030,Fleet Partner,Two Wheeler,13
+DP00386,ST019,Contract,Three Wheeler,6
+DP00387,ST053,Full Time,Three Wheeler,51
+DP00388,ST052,Contract,Two Wheeler,71
+DP00389,ST001,Contract,Two Wheeler,47
+DP00390,ST050,Fleet Partner,Two Wheeler,44
+DP00391,ST029,Contract,Two Wheeler,3
+DP00392,ST020,Contract,Two Wheeler,2
+DP00393,ST021,Full Time,Two Wheeler,36
+DP00394,ST028,Contract,Three Wheeler,38
+DP00395,ST035,Full Time,Two Wheeler,31
+DP00396,ST058,Fleet Partner,Two Wheeler,68
+DP00397,ST002,Contract,Two Wheeler,24
+DP00398,ST037,Contract,Two Wheeler,71
+DP00399,ST004,Contract,Van,19
+DP00400,ST001,Full Time,Two Wheeler,24
+DP00401,ST019,Full Time,Three Wheeler,22
+DP00402,ST047,Full Time,Van,57
+DP00403,ST021,Full Time,Two Wheeler,24
+DP00404,ST022,Full Time,Three Wheeler,34
+DP00405,ST055,Contract,Van,9
+DP00406,ST017,Contract,Two Wheeler,29
+DP00407,ST047,Contract,Two Wheeler,15
+DP00408,ST050,Contract,Two Wheeler,55
+DP00409,ST039,Full Time,Two Wheeler,59
+DP00410,ST059,Contract,Three Wheeler,20
+DP00411,ST060,Full Time,Two Wheeler,72
+DP00412,ST004,Fleet Partner,Three Wheeler,31
+DP00413,ST011,Contract,Two Wheeler,61
+DP00414,ST024,Full Time,Two Wheeler,18
+DP00415,ST040,Contract,Two Wheeler,62
+DP00416,ST017,Contract,Three Wheeler,11
+DP00417,ST039,Full Time,Two Wheeler,27
+DP00418,ST054,Full Time,Two Wheeler,28
+DP00419,ST001,Full Time,Two Wheeler,14
+DP00420,ST053,Contract,Two Wheeler,70
+DP00421,ST030,Contract,Two Wheeler,22
+DP00422,ST055,Contract,Three Wheeler,31
+DP00423,ST041,Full Time,Two Wheeler,2
+DP00424,ST003,Full Time,Two Wheeler,50
+DP00425,ST055,Contract,Three Wheeler,13
+DP00426,ST004,Full Time,Two Wheeler,21
+DP00427,ST016,Contract,Two Wheeler,67
+DP00428,ST034,Full Time,Two Wheeler,63
+DP00429,ST055,Full Time,Two Wheeler,9
+DP00430,ST011,Contract,Two Wheeler,45
+DP00431,ST033,Full Time,Van,54
+DP00432,ST007,Contract,Two Wheeler,69
+DP00433,ST021,Contract,Two Wheeler,18
+DP00434,ST016,Contract,Three Wheeler,24
+DP00435,ST026,Fleet Partner,Three Wheeler,18
+DP00436,ST043,Contract,Two Wheeler,39
+DP00437,ST044,Contract,Two Wheeler,44
+DP00438,ST041,Contract,Two Wheeler,14
+DP00439,ST002,Contract,Van,2
+DP00440,ST048,Contract,Two Wheeler,10
+DP00441,ST039,Contract,Three Wheeler,16
+DP00442,ST004,Full Time,Two Wheeler,43
+DP00443,ST057,Contract,Three Wheeler,15
+DP00444,ST046,Contract,Van,58
+DP00445,ST042,Fleet Partner,Two Wheeler,47
+DP00446,ST030,Contract,Two Wheeler,15
+DP00447,ST048,Full Time,Two Wheeler,72
+DP00448,ST019,Contract,Three Wheeler,51
+DP00449,ST044,Contract,Two Wheeler,63
+DP00450,ST037,Contract,Two Wheeler,49
+DP00451,ST037,Contract,Two Wheeler,48
+DP00452,ST048,Full Time,Three Wheeler,35
+DP00453,ST011,Fleet Partner,Two Wheeler,48
+DP00454,ST007,Fleet Partner,Van,56
+DP00455,ST034,Fleet Partner,Two Wheeler,72
+DP00456,ST049,Contract,Two Wheeler,43
+DP00457,ST016,Full Time,Two Wheeler,55
+DP00458,ST035,Fleet Partner,Two Wheeler,69
+DP00459,ST058,Full Time,Two Wheeler,44
+DP00460,ST038,Full Time,Two Wheeler,55
+DP00461,ST005,Contract,Three Wheeler,14
+DP00462,ST053,Contract,Three Wheeler,64
+DP00463,ST059,Contract,Van,71
+DP00464,ST043,Contract,Van,27
+DP00465,ST037,Full Time,Two Wheeler,64
+DP00466,ST036,Contract,Two Wheeler,59
+DP00467,ST038,Fleet Partner,Two Wheeler,17
+DP00468,ST021,Fleet Partner,Two Wheeler,72
+DP00469,ST039,Full Time,Two Wheeler,43
+DP00470,ST031,Full Time,Two Wheeler,12
+DP00471,ST048,Full Time,Van,8
+DP00472,ST051,Contract,Two Wheeler,37
+DP00473,ST043,Contract,Two Wheeler,38
+DP00474,ST060,Contract,Two Wheeler,63
+DP00475,ST027,Full Time,Two Wheeler,37
+DP00476,ST046,Contract,Three Wheeler,29
+DP00477,ST021,Contract,Two Wheeler,23
+DP00478,ST048,Contract,Two Wheeler,37
+DP00479,ST017,Full Time,Two Wheeler,20
+DP00480,ST042,Contract,Two Wheeler,54
+DP00481,ST001,Fleet Partner,Two Wheeler,10
+DP00482,ST047,Contract,Three Wheeler,60
+DP00483,ST018,Contract,Three Wheeler,16
+DP00484,ST015,Full Time,Two Wheeler,15
+DP00485,ST021,Full Time,Two Wheeler,71
+DP00486,ST026,Full Time,Two Wheeler,29
+DP00487,ST008,Full Time,Two Wheeler,49
+DP00488,ST034,Full Time,Two Wheeler,29
+DP00489,ST008,Contract,Two Wheeler,71
+DP00490,ST033,Contract,Two Wheeler,12
+DP00491,ST023,Contract,Three Wheeler,34
+DP00492,ST036,Contract,Van,7
+DP00493,ST010,Full Time,Two Wheeler,42
+DP00494,ST059,Full Time,Two Wheeler,54
+DP00495,ST001,Full Time,Two Wheeler,34
+DP00496,ST052,Contract,Two Wheeler,62
+DP00497,ST022,Contract,Two Wheeler,56
+DP00498,ST050,Contract,Two Wheeler,69
+DP00499,ST036,Fleet Partner,Van,72
+DP00500,ST050,Full Time,Two Wheeler,69
+DP00501,ST034,Contract,Two Wheeler,32
+DP00502,ST048,Full Time,Two Wheeler,72
+DP00503,ST040,Full Time,Two Wheeler,48
+DP00504,ST041,Contract,Two Wheeler,6
+DP00505,ST035,Contract,Two Wheeler,6
+DP00506,ST016,Contract,Two Wheeler,29
+DP00507,ST051,Full Time,Two Wheeler,41
+DP00508,ST052,Contract,Two Wheeler,6
+DP00509,ST044,Fleet Partner,Three Wheeler,42
+DP00510,ST017,Contract,Three Wheeler,49
+DP00511,ST025,Contract,Two Wheeler,50
+DP00512,ST044,Contract,Two Wheeler,71
+DP00513,ST012,Full Time,Three Wheeler,27
+DP00514,ST007,Contract,Van,3
+DP00515,ST025,Full Time,Three Wheeler,69
+DP00516,ST033,Contract,Two Wheeler,38
+DP00517,ST054,Full Time,Three Wheeler,46
+DP00518,ST020,Contract,Two Wheeler,39
+DP00519,ST013,Contract,Two Wheeler,36
+DP00520,ST043,Full Time,Two Wheeler,12
+DP00521,ST053,Contract,Van,41
+DP00522,ST052,Full Time,Van,61
+DP00523,ST038,Contract,Two Wheeler,9
+DP00524,ST001,Fleet Partner,Two Wheeler,29
+DP00525,ST040,Full Time,Two Wheeler,68
+DP00526,ST007,Full Time,Two Wheeler,31
+DP00527,ST048,Fleet Partner,Two Wheeler,12
+DP00528,ST056,Contract,Two Wheeler,70
+DP00529,ST037,Contract,Two Wheeler,10
+DP00530,ST015,Contract,Two Wheeler,18
+DP00531,ST018,Full Time,Van,34
+DP00532,ST044,Fleet Partner,Three Wheeler,28
+DP00533,ST046,Contract,Two Wheeler,30
+DP00534,ST049,Contract,Two Wheeler,56
+DP00535,ST007,Contract,Two Wheeler,41
+DP00536,ST045,Contract,Two Wheeler,35
+DP00537,ST058,Full Time,Two Wheeler,51
+DP00538,ST002,Fleet Partner,Two Wheeler,44
+DP00539,ST026,Contract,Two Wheeler,46
+DP00540,ST045,Full Time,Van,35
+DP00541,ST032,Full Time,Three Wheeler,40
+DP00542,ST058,Contract,Two Wheeler,21
+DP00543,ST041,Contract,Two Wheeler,30
+DP00544,ST023,Full Time,Two Wheeler,12
+DP00545,ST038,Contract,Two Wheeler,6
+DP00546,ST043,Contract,Two Wheeler,62
+DP00547,ST047,Contract,Two Wheeler,59
+DP00548,ST017,Fleet Partner,Two Wheeler,20
+DP00549,ST055,Full Time,Van,34
+DP00550,ST060,Fleet Partner,Three Wheeler,72
+DP00551,ST013,Full Time,Two Wheeler,39
+DP00552,ST013,Full Time,Three Wheeler,1
+DP00553,ST024,Full Time,Three Wheeler,42
+DP00554,ST019,Fleet Partner,Three Wheeler,64
+DP00555,ST012,Full Time,Two Wheeler,17
+DP00556,ST011,Full Time,Two Wheeler,69
+DP00557,ST043,Full Time,Three Wheeler,55
+DP00558,ST058,Contract,Van,5
+DP00559,ST006,Contract,Two Wheeler,72
+DP00560,ST035,Full Time,Van,46
+DP00561,ST017,Contract,Two Wheeler,16
+DP00562,ST015,Fleet Partner,Two Wheeler,57
+DP00563,ST035,Fleet Partner,Van,60
+DP00564,ST009,Fleet Partner,Three Wheeler,45
+DP00565,ST005,Full Time,Two Wheeler,70
+DP00566,ST053,Full Time,Three Wheeler,64
+DP00567,ST027,Full Time,Two Wheeler,23
+DP00568,ST004,Fleet Partner,Two Wheeler,10
+DP00569,ST053,Contract,Two Wheeler,59
+DP00570,ST039,Contract,Two Wheeler,69
+DP00571,ST045,Contract,Two Wheeler,22
+DP00572,ST037,Contract,Two Wheeler,40
+DP00573,ST029,Contract,Two Wheeler,37
+DP00574,ST047,Contract,Two Wheeler,25
+DP00575,ST021,Contract,Two Wheeler,39
+DP00576,ST041,Full Time,Two Wheeler,38
+DP00577,ST053,Full Time,Two Wheeler,71
+DP00578,ST051,Full Time,Two Wheeler,25
+DP00579,ST034,Fleet Partner,Two Wheeler,11
+DP00580,ST003,Fleet Partner,Three Wheeler,33
+DP00581,ST001,Contract,Two Wheeler,11
+DP00582,ST026,Contract,Two Wheeler,12
+DP00583,ST040,Full Time,Two Wheeler,46
+DP00584,ST005,Full Time,Two Wheeler,61
+DP00585,ST025,Full Time,Two Wheeler,9
+DP00586,ST025,Full Time,Three Wheeler,29
+DP00587,ST028,Contract,Two Wheeler,14
+DP00588,ST034,Full Time,Three Wheeler,34
+DP00589,ST017,Fleet Partner,Van,43
+DP00590,ST036,Contract,Three Wheeler,66
+DP00591,ST028,Full Time,Three Wheeler,65
+DP00592,ST056,Contract,Two Wheeler,66
+DP00593,ST020,Contract,Two Wheeler,31
+DP00594,ST056,Contract,Two Wheeler,57
+DP00595,ST058,Full Time,Two Wheeler,21
+DP00596,ST019,Contract,Two Wheeler,3
+DP00597,ST025,Contract,Three Wheeler,67
+DP00598,ST042,Contract,Van,66
+DP00599,ST028,Full Time,Van,14
+DP00600,ST043,Fleet Partner,Two Wheeler,14
+DP00601,ST016,Full Time,Van,66
+DP00602,ST058,Fleet Partner,Three Wheeler,32
+DP00603,ST042,Full Time,Three Wheeler,57
+DP00604,ST006,Contract,Two Wheeler,66
+DP00605,ST015,Full Time,Two Wheeler,40
+DP00606,ST038,Contract,Two Wheeler,7
+DP00607,ST018,Fleet Partner,Two Wheeler,44
+DP00608,ST025,Full Time,Two Wheeler,10
+DP00609,ST039,Full Time,Two Wheeler,50
+DP00610,ST021,Fleet Partner,Two Wheeler,42
+DP00611,ST055,Fleet Partner,Two Wheeler,32
+DP00612,ST038,Contract,Two Wheeler,34
+DP00613,ST026,Contract,Three Wheeler,70
+DP00614,ST017,Full Time,Two Wheeler,29
+DP00615,ST018,Contract,Two Wheeler,62
+DP00616,ST003,Contract,Two Wheeler,59
+DP00617,ST006,Full Time,Two Wheeler,72
+DP00618,ST047,Full Time,Two Wheeler,65
+DP00619,ST047,Fleet Partner,Two Wheeler,45
+DP00620,ST006,Contract,Two Wheeler,72
+DP00621,ST034,Contract,Two Wheeler,51
+DP00622,ST020,Fleet Partner,Two Wheeler,9
+DP00623,ST042,Contract,Two Wheeler,7
+DP00624,ST036,Full Time,Van,49
+DP00625,ST048,Fleet Partner,Two Wheeler,39
+DP00626,ST038,Fleet Partner,Two Wheeler,63
+DP00627,ST012,Full Time,Three Wheeler,39
+DP00628,ST040,Full Time,Three Wheeler,18
+DP00629,ST051,Contract,Two Wheeler,62
+DP00630,ST060,Full Time,Van,35
+DP00631,ST043,Full Time,Two Wheeler,69
+DP00632,ST025,Full Time,Two Wheeler,1
+DP00633,ST031,Contract,Three Wheeler,2
+DP00634,ST009,Full Time,Van,10
+DP00635,ST039,Fleet Partner,Two Wheeler,69
+DP00636,ST009,Contract,Two Wheeler,10
+DP00637,ST016,Contract,Two Wheeler,52
+DP00638,ST031,Contract,Three Wheeler,51
+DP00639,ST029,Contract,Two Wheeler,64
+DP00640,ST024,Contract,Van,45
+DP00641,ST039,Fleet Partner,Two Wheeler,2
+DP00642,ST055,Contract,Three Wheeler,3
+DP00643,ST056,Contract,Three Wheeler,2
+DP00644,ST031,Contract,Two Wheeler,43
+DP00645,ST034,Contract,Two Wheeler,31
+DP00646,ST028,Contract,Two Wheeler,5
+DP00647,ST054,Contract,Two Wheeler,2
+DP00648,ST052,Fleet Partner,Two Wheeler,15
+DP00649,ST004,Contract,Three Wheeler,35
+DP00650,ST048,Full Time,Two Wheeler,65
+DP00651,ST002,Contract,Two Wheeler,60
+DP00652,ST043,Contract,Two Wheeler,33
+DP00653,ST021,Contract,Two Wheeler,21
+DP00654,ST032,Contract,Two Wheeler,57
+DP00655,ST047,Fleet Partner,Van,68
+DP00656,ST015,Full Time,Three Wheeler,23
+DP00657,ST008,Fleet Partner,Two Wheeler,36
+DP00658,ST035,Contract,Van,8
+DP00659,ST051,Full Time,Two Wheeler,10
+DP00660,ST007,Full Time,Van,64
+DP00661,ST024,Fleet Partner,Two Wheeler,17
+DP00662,ST033,Contract,Two Wheeler,12
+DP00663,ST014,Full Time,Three Wheeler,23
+DP00664,ST052,Contract,Two Wheeler,26
+DP00665,ST036,Full Time,Three Wheeler,15
+DP00666,ST031,Contract,Three Wheeler,51
+DP00667,ST009,Full Time,Two Wheeler,42
+DP00668,ST005,Contract,Two Wheeler,43
+DP00669,ST010,Contract,Two Wheeler,71
+DP00670,ST002,Contract,Two Wheeler,67
+DP00671,ST033,Full Time,Two Wheeler,21
+DP00672,ST052,Contract,Two Wheeler,72
+DP00673,ST046,Contract,Two Wheeler,49
+DP00674,ST014,Contract,Two Wheeler,11
+DP00675,ST012,Fleet Partner,Two Wheeler,23
+DP00676,ST032,Contract,Two Wheeler,17
+DP00677,ST047,Full Time,Two Wheeler,58
+DP00678,ST047,Full Time,Three Wheeler,47
+DP00679,ST032,Contract,Two Wheeler,57
+DP00680,ST016,Contract,Two Wheeler,11
+DP00681,ST029,Fleet Partner,Three Wheeler,38
+DP00682,ST045,Full Time,Two Wheeler,40
+DP00683,ST053,Full Time,Two Wheeler,50
+DP00684,ST005,Contract,Two Wheeler,27
+DP00685,ST047,Fleet Partner,Two Wheeler,5
+DP00686,ST045,Contract,Three Wheeler,64
+DP00687,ST013,Contract,Two Wheeler,31
+DP00688,ST004,Fleet Partner,Two Wheeler,67
+DP00689,ST019,Contract,Two Wheeler,30
+DP00690,ST017,Contract,Two Wheeler,19
+DP00691,ST007,Fleet Partner,Two Wheeler,34
+DP00692,ST016,Full Time,Two Wheeler,7
+DP00693,ST012,Full Time,Two Wheeler,41
+DP00694,ST054,Fleet Partner,Two Wheeler,72
+DP00695,ST006,Contract,Two Wheeler,19
+DP00696,ST033,Full Time,Van,11
+DP00697,ST020,Contract,Two Wheeler,10
+DP00698,ST051,Contract,Three Wheeler,13
+DP00699,ST029,Full Time,Van,29
+DP00700,ST035,Contract,Two Wheeler,19
+DP00701,ST024,Full Time,Three Wheeler,52
+DP00702,ST049,Full Time,Van,25
+DP00703,ST041,Full Time,Two Wheeler,27
+DP00704,ST034,Contract,Two Wheeler,11
+DP00705,ST024,Fleet Partner,Two Wheeler,42
+DP00706,ST027,Contract,Two Wheeler,24
+DP00707,ST016,Contract,Two Wheeler,51
+DP00708,ST040,Full Time,Two Wheeler,2
+DP00709,ST018,Contract,Two Wheeler,47
+DP00710,ST018,Contract,Two Wheeler,58
+DP00711,ST028,Contract,Two Wheeler,52
+DP00712,ST056,Contract,Two Wheeler,19
+DP00713,ST027,Contract,Two Wheeler,51
+DP00714,ST055,Full Time,Van,59
+DP00715,ST032,Fleet Partner,Three Wheeler,38
+DP00716,ST005,Contract,Two Wheeler,47
+DP00717,ST036,Fleet Partner,Three Wheeler,59
+DP00718,ST056,Full Time,Three Wheeler,35
+DP00719,ST053,Full Time,Three Wheeler,11
+DP00720,ST011,Contract,Three Wheeler,71
+DP00721,ST017,Contract,Two Wheeler,24
+DP00722,ST041,Contract,Two Wheeler,28
+DP00723,ST027,Full Time,Three Wheeler,45
+DP00724,ST050,Contract,Three Wheeler,13
+DP00725,ST032,Full Time,Two Wheeler,25
+DP00726,ST015,Contract,Two Wheeler,42
+DP00727,ST020,Full Time,Two Wheeler,53
+DP00728,ST007,Fleet Partner,Two Wheeler,11
+DP00729,ST018,Full Time,Two Wheeler,60
+DP00730,ST046,Contract,Two Wheeler,20
+DP00731,ST014,Full Time,Two Wheeler,66
+DP00732,ST027,Full Time,Two Wheeler,66
+DP00733,ST011,Contract,Two Wheeler,52
+DP00734,ST030,Full Time,Two Wheeler,65
+DP00735,ST058,Contract,Two Wheeler,12
+DP00736,ST046,Full Time,Two Wheeler,34
+DP00737,ST046,Contract,Two Wheeler,11
+DP00738,ST016,Fleet Partner,Two Wheeler,35
+DP00739,ST019,Contract,Two Wheeler,42
+DP00740,ST006,Full Time,Two Wheeler,41
+DP00741,ST056,Contract,Three Wheeler,6
+DP00742,ST058,Full Time,Two Wheeler,7
+DP00743,ST021,Contract,Two Wheeler,72
+DP00744,ST042,Contract,Two Wheeler,19
+DP00745,ST013,Full Time,Two Wheeler,36
+DP00746,ST040,Full Time,Two Wheeler,42
+DP00747,ST006,Contract,Two Wheeler,12
+DP00748,ST020,Contract,Three Wheeler,24
+DP00749,ST024,Full Time,Two Wheeler,44
+DP00750,ST060,Fleet Partner,Three Wheeler,16
+DP00751,ST029,Full Time,Van,58
+DP00752,ST014,Contract,Two Wheeler,47
+DP00753,ST003,Full Time,Van,72
+DP00754,ST011,Fleet Partner,Two Wheeler,41
+DP00755,ST015,Contract,Two Wheeler,58
+DP00756,ST020,Full Time,Two Wheeler,24
+DP00757,ST009,Fleet Partner,Two Wheeler,50
+DP00758,ST045,Full Time,Two Wheeler,68
+DP00759,ST024,Fleet Partner,Two Wheeler,60
+DP00760,ST015,Contract,Two Wheeler,56
+DP00761,ST032,Full Time,Two Wheeler,33
+DP00762,ST019,Contract,Two Wheeler,43
+DP00763,ST042,Full Time,Two Wheeler,43
+DP00764,ST032,Contract,Van,16
+DP00765,ST056,Contract,Two Wheeler,19
+DP00766,ST039,Contract,Van,47
+DP00767,ST023,Contract,Two Wheeler,46
+DP00768,ST009,Fleet Partner,Two Wheeler,50
+DP00769,ST007,Contract,Two Wheeler,44
+DP00770,ST040,Contract,Two Wheeler,42
+DP00771,ST002,Full Time,Two Wheeler,38
+DP00772,ST023,Fleet Partner,Two Wheeler,46
+DP00773,ST002,Fleet Partner,Three Wheeler,27
+DP00774,ST021,Fleet Partner,Two Wheeler,12
+DP00775,ST054,Contract,Two Wheeler,49
+DP00776,ST005,Full Time,Two Wheeler,25
+DP00777,ST059,Full Time,Two Wheeler,55
+DP00778,ST059,Contract,Van,65
+DP00779,ST052,Full Time,Two Wheeler,29
+DP00780,ST042,Contract,Two Wheeler,10
+DP00781,ST011,Contract,Van,1
+DP00782,ST006,Contract,Van,43
+DP00783,ST056,Contract,Three Wheeler,64
+DP00784,ST022,Full Time,Three Wheeler,65
+DP00785,ST027,Contract,Two Wheeler,65
+DP00786,ST005,Full Time,Two Wheeler,2
+DP00787,ST004,Full Time,Two Wheeler,4
+DP00788,ST033,Contract,Two Wheeler,70
+DP00789,ST025,Full Time,Three Wheeler,49
+DP00790,ST043,Full Time,Two Wheeler,64
+DP00791,ST051,Full Time,Two Wheeler,71
+DP00792,ST004,Full Time,Three Wheeler,52
+DP00793,ST059,Full Time,Two Wheeler,29
+DP00794,ST056,Contract,Two Wheeler,52
+DP00795,ST035,Contract,Three Wheeler,46
+DP00796,ST023,Full Time,Two Wheeler,63
+DP00797,ST010,Full Time,Two Wheeler,63
+DP00798,ST015,Full Time,Two Wheeler,13
+DP00799,ST043,Full Time,Two Wheeler,64
+DP00800,ST008,Contract,Two Wheeler,51
