@@ -1,0 +1,11 @@
+Count of order_id,Column Labels,,,
+Row Labels,Cancelled,Failed,Returned,Grand Total
+Access restricted,,503,,503
+Address not found,,485,,485
+Customer refused,,467,,467
+Customer unavailable,,472,,472
+Incorrect address,,435,,435
+Vehicle issue,,472,,472
+Weather disruption,,480,,480
+(blank),2188,,1147,3335
+Grand Total,2188,3314,1147,6649
